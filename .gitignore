@@ -1,0 +1,11 @@
+# Archivos de sistema y entorno
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+*.csv
+
+# IDEs
+.vscode/
+.idea/
