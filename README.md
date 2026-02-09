@@ -1,4 +1,4 @@
-# 📡 Telecom Churn Analytics Pipeline
+# Telecom Churn Analytics Pipeline
 
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 ![Python](https://img.shields.io/badge/Python-3.9.13-blue)
@@ -10,14 +10,13 @@ Un pipeline de datos End-to-End diseñado para analizar y predecir la fuga de cl
 ![Dashboard Preview](assets/churn-dashboard.png)
 *(Vista previa del Dashboard interactivo generado)*
 
-## 💼 El Reto de Negocio
+## El Reto de negocio
 En el sector telecomunicaciones, la rotación de clientes impacta directamente en la rentabilidad. El objetivo fue transformar datos crudos y dispersos en insights visuales que respondan:
 1. ¿Qué segmento de clientes tiene la mayor tasa de abandono?
 2. ¿Cómo influye el tipo de contrato y método de pago en la fidelidad?
 3. ¿Cuál es el impacto financiero mensual de la fuga?
 
-## ⚙️ Arquitectura de la Solución
-
+## Arquitectura
 El flujo de trabajo sigue un proceso **ETL (Extract, Transform, Load)** moderno:
 
 1.  **Ingesta (Cloud Storage):** * Almacenamiento de dataset crudo en **AWS S3** (Bucket privado).
@@ -30,7 +29,7 @@ El flujo de trabajo sigue un proceso **ETL (Extract, Transform, Load)** moderno:
     * Conexión al dataset procesado.
     * Creación de medidas DAX y visualizaciones interactivas.
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
 * **Lenguaje:** Python 3.9.13
 * **Librerías:** `boto3` (AWS SDK), `pandas`, `numpy`
@@ -38,7 +37,7 @@ El flujo de trabajo sigue un proceso **ETL (Extract, Transform, Load)** moderno:
 * **Visualización:** Microsoft Power BI
 * **Fuente de Datos:** [Telco Customer Churn Dataset (Kaggle)](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 
-## 🚀 Cómo ejecutar el script ETL
+## Cómo ejecutar el script ETL
 
 1.  **Clonar el repositorio:**
     ```bash
@@ -61,9 +60,9 @@ El flujo de trabajo sigue un proceso **ETL (Extract, Transform, Load)** moderno:
     ```
     *Output esperado: `Entel_Data_Limpia.csv` generado localmente.*
 
-## 📈 Resultados Clave (Insights)
+## Insigths
 * Se identificó que los clientes con contratos **"Mes a Mes"** representan el mayor riesgo de fuga.
 * Los nuevos usuarios (0-1 año) tienen una tasa de deserción significativamente más alta, sugiriendo la necesidad de mejorar el proceso de *Onboarding*.
 
 ---
-*Desarrollado por [Arturo Adrianzén](https://www.linkedin.com/in/aadrianzen/) - Estudiante de Ingeniería de Software UPC.*
+*developed by [Arturo Adrianzén](https://www.linkedin.com/in/aadrianzen/) - Estudiante de Ingeniería de Software UPC.*
